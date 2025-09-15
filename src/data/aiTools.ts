@@ -430,6 +430,78 @@ export const presentationTools: Tool[] = [
     features: ["Design", "Prototyping"],
     rating: 4.1,
     userCount: "1M+"
+  },
+  {
+    id: "p6",
+    name: "Beautiful.ai",
+    description: "AI-powered presentation software that automatically designs slides based on your content and brand guidelines.",
+    categories: ["Presentation", "AI"],
+    tags: ["ai-presentation", "auto-design", "brand-guidelines", "smart-layouts"],
+    pricing: "Freemium",
+    url: "https://beautiful.ai",
+    features: ["AI-powered design", "Auto-layout", "Brand consistency", "Smart templates", "Real-time collaboration"],
+    rating: 4.6,
+    userCount: "500k+"
+  },
+  {
+    id: "p7",
+    name: "Simplified Presentation Maker",
+    description: "AI-powered presentation creation tool with smart templates and automated design suggestions.",
+    categories: ["Presentation", "AI"],
+    tags: ["ai-presentation", "smart-templates", "auto-design", "easy-creation"],
+    pricing: "Freemium",
+    url: "https://simplified.co",
+    features: ["AI presentation maker", "Smart templates", "Auto-design", "Easy creation", "Multiple formats"],
+    rating: 4.4,
+    userCount: "200k+"
+  },
+  {
+    id: "p8",
+    name: "Designs.ai",
+    description: "AI-powered design platform for creating presentations, logos, videos, and other visual content.",
+    categories: ["Presentation", "AI", "Content Creation"],
+    tags: ["ai-design", "presentations", "logos", "videos", "visual-content"],
+    pricing: "Freemium",
+    url: "https://designs.ai",
+    features: ["AI design platform", "Presentation creation", "Logo design", "Video creation", "Brand kit"],
+    rating: 4.5,
+    userCount: "300k+"
+  },
+  {
+    id: "p9",
+    name: "SlideBean",
+    description: "AI-powered presentation platform that helps create investor-ready pitch decks and business presentations.",
+    categories: ["Presentation", "AI", "Marketing"],
+    tags: ["pitch-decks", "business-presentations", "investor-ready", "ai-powered"],
+    pricing: "Freemium",
+    url: "https://slidebean.com",
+    features: ["Pitch deck creation", "Business presentations", "AI assistance", "Investor templates", "Financial modeling"],
+    rating: 4.3,
+    userCount: "150k+"
+  },
+  {
+    id: "p10",
+    name: "Visme Presentation Generator",
+    description: "AI-powered presentation generator that creates professional slides from text content with smart design suggestions.",
+    categories: ["Presentation", "AI"],
+    tags: ["ai-generator", "professional-slides", "smart-design", "text-to-presentation"],
+    pricing: "Freemium",
+    url: "https://visme.co",
+    features: ["AI presentation generator", "Professional templates", "Smart design", "Text-to-slides", "Brand customization"],
+    rating: 4.4,
+    userCount: "400k+"
+  },
+  {
+    id: "p11",
+    name: "Gamma AI",
+    description: "AI-powered presentation and document creation platform that generates beautiful slides, documents, and web pages from text prompts.",
+    categories: ["Presentation", "AI", "Content Creation"],
+    tags: ["ai-generation", "text-to-presentation", "document-creation", "web-pages"],
+    pricing: "Freemium",
+    url: "https://gamma.app",
+    features: ["AI generation", "Text-to-presentation", "Document creation", "Web page generation", "Real-time collaboration"],
+    rating: 4.7,
+    userCount: "1M+"
   }
 ];
 
@@ -696,6 +768,90 @@ export const marketingTools: Tool[] = [
     features: ["Marketing analytics", "Insights"],
     rating: 4.2,
     userCount: "100k+"
+  },
+  {
+    id: "m6",
+    name: "Ocoya",
+    description: "AI-powered social media management tool that simplifies content creation, scheduling, and analytics. Features over 10,000 templates, AI-generated hashtags, and multi-platform integration.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "templates", "analytics"],
+    pricing: "Freemium",
+    url: "https://ocoya.com",
+    features: ["AI content creation", "10,000+ templates", "Multi-platform scheduling", "AI-generated hashtags", "Analytics dashboard", "Stock photo integration"],
+    rating: 4.4,
+    userCount: "50k+"
+  },
+  {
+    id: "m7",
+    name: "FeedHive",
+    description: "AI-enabled social media management tool designed to enhance online engagement and streamline content creation. Offers advanced scheduling, AI-driven content suggestions, and comprehensive analytics.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "analytics", "engagement"],
+    pricing: "Freemium",
+    url: "https://feedhive.io",
+    features: ["AI content suggestions", "Multi-channel scheduling", "500+ post templates", "A/B testing", "Content recycling", "Analytics dashboard"],
+    rating: 4.3,
+    userCount: "30k+"
+  },
+  {
+    id: "m8",
+    name: "Riona AI",
+    description: "AI-powered social media management tool for content creation, scheduling, and analytics.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "analytics"],
+    pricing: "Freemium",
+    url: "https://riona.ai",
+    features: ["AI content creation", "Social media scheduling", "Analytics", "Multi-platform support"],
+    rating: 4.0,
+    userCount: "10k+"
+  },
+  {
+    id: "m9",
+    name: "Sintra AI",
+    description: "AI-driven social media management platform for automated content creation and scheduling.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "automation"],
+    pricing: "Freemium",
+    url: "https://sintra.ai",
+    features: ["AI content generation", "Automated scheduling", "Social media analytics", "Content optimization"],
+    rating: 4.0,
+    userCount: "10k+"
+  },
+  {
+    id: "m10",
+    name: "Beam AI",
+    description: "Social media management tool with AI-powered content creation and scheduling capabilities.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "management"],
+    pricing: "Freemium",
+    url: "https://beam.ai",
+    features: ["AI content creation", "Social media scheduling", "Analytics dashboard", "Multi-platform integration"],
+    rating: 4.0,
+    userCount: "10k+"
+  },
+  {
+    id: "m11",
+    name: "PostHero",
+    description: "AI-enhanced social media management platform for content creation, scheduling, and performance tracking.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "performance-tracking"],
+    pricing: "Freemium",
+    url: "https://posthero.ai",
+    features: ["AI content generation", "Post scheduling", "Performance analytics", "Social media management"],
+    rating: 4.0,
+    userCount: "10k+"
+  },
+  {
+    id: "m12",
+    name: "Blaze AI",
+    description: "Social media management tool powered by AI for content creation, scheduling, and analytics.",
+    categories: ["Marketing"],
+    tags: ["social-media", "content-creation", "scheduling", "ai", "analytics"],
+    pricing: "Freemium",
+    url: "https://blaze.ai",
+    features: ["AI content creation", "Social media scheduling", "Analytics", "Content optimization"],
+    rating: 4.0,
+    userCount: "10k+"
   }
 ];
 
